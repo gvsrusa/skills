@@ -30,4 +30,4 @@ A review gives you the current journey, specific points of friction, two alterna
 
 When you request implementation, the agent builds a complete journey first, checks it on desktop and mobile, then applies the direction to the remaining screens in scope. Its report identifies observed changes, checks performed, and any paths it could not verify.
 
-[Agent instructions](SKILL.md) · [All skills](../../README.md)
+[Agent instructions](SKILL.md) · [All skills](../README.md)

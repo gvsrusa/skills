@@ -6,7 +6,7 @@ A collection of reusable workflows for AI agents. Each entry links to a usage gu
 
 | Skill | When to use it | What the agent does |
 | --- | --- | --- |
-| [Product UX Redesign](skills/product-ux-redesign/README.md) · [Agent instructions](skills/product-ux-redesign/SKILL.md) | An existing website or app makes a task difficult to complete, or its screens need a different layout, navigation structure, or motion. | Maps the current journey and identifies friction, sketches two ways to reorganize it, and explains the tradeoffs on desktop and mobile. When asked to implement, the agent builds the chosen flow, checks keyboard navigation, reduced motion, direct links, and error recovery, and reports what changed. |
+| [Product UX Redesign](product-ux-redesign/README.md) · [Agent instructions](product-ux-redesign/SKILL.md) | An existing website or app makes a task difficult to complete, or its screens need a different layout, navigation structure, or motion. | Maps the current journey and identifies friction, sketches two ways to reorganize it, and explains the tradeoffs on desktop and mobile. When asked to implement, the agent builds the chosen flow, checks keyboard navigation, reduced motion, direct links, and error recovery, and reports what changed. |
 
 ## Install
 
