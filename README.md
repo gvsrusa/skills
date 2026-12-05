@@ -1,12 +1,12 @@
 # Agent Skills
 
-A collection of reusable workflows for AI agents. Each catalog entry links to a `SKILL.md` file with instructions the agent can follow in your project.
+A collection of reusable workflows for AI agents. Each entry links to a usage guide with examples and to the instructions your agent follows.
 
 ## Skill catalog
 
 | Skill | When to use it | What the agent does |
 | --- | --- | --- |
-| [Product UX Redesign](skills/product-ux-redesign/SKILL.md) | An existing website or app makes a task difficult to complete, or its screens need a different layout, navigation structure, or motion. | Maps the current journey and identifies friction, sketches two ways to reorganize it, and explains the tradeoffs on desktop and mobile. When asked to implement, the agent builds the chosen flow, checks keyboard navigation, reduced motion, direct links, and error recovery, and reports what changed. |
+| [Product UX Redesign](skills/product-ux-redesign/README.md) · [Agent instructions](skills/product-ux-redesign/SKILL.md) | An existing website or app makes a task difficult to complete, or its screens need a different layout, navigation structure, or motion. | Maps the current journey and identifies friction, sketches two ways to reorganize it, and explains the tradeoffs on desktop and mobile. When asked to implement, the agent builds the chosen flow, checks keyboard navigation, reduced motion, direct links, and error recovery, and reports what changed. |
 
 ## Install
 
@@ -30,4 +30,4 @@ Mention the skill by name, describe the task, and specify the result you want. F
 
 > Use Product UX Redesign to walk through checkout on mobile. Sketch two ways to arrange the order summary and payment form, and explain what the shopper can see before they commit to paying.
 
-If your assistant accepts files or text instructions, you can also open a skill from the catalog and attach or paste its contents. For a design review, include screenshots of the flow. For implementation, give the agent access to the project.
+If your assistant accepts files or text instructions, you can also open the agent instructions from the catalog and attach or paste the `SKILL.md` contents. For a design review, include screenshots of the flow. For implementation, give the agent access to the project.
