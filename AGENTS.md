@@ -11,7 +11,7 @@ Create a folder for each skill directly at the repository root and place its ins
 Add `README.md` beside each `SKILL.md`. Write it for someone deciding whether to use the skill. Include:
 
 - The problem it solves, when to use it, and what the user should provide.
-- A copyable install command using the actual skill name: `npx skills add gvsrusa/skills --skill <skill-name>`.
+- Copyable project and global install commands using the actual skill name. Start with `npx skills add gvsrusa/skills --skill <skill-name>` and add `--global --agent '*'` for a user-wide install across supported agents.
 - At least one realistic example prompt and the result the user can expect from it.
 - Relative links to `SKILL.md` and back to `../README.md`.
 

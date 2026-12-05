@@ -4,17 +4,33 @@ Use this skill to rethink how someone completes a task in an existing website or
 
 ## Install
 
+### Install in one project
+
 Run this from the project you want to redesign, then select your coding agent if prompted.
 
 ```sh
 npx skills add gvsrusa/skills --skill product-ux-redesign
 ```
 
+### Install across projects
+
+To make Product UX Redesign available across your projects for every coding agent supported by the installer, run this once for your user account.
+
+```sh
+npx skills add gvsrusa/skills --skill product-ux-redesign --global --agent '*'
+```
+
+Keep the quotes around `'*'` so your shell passes the wildcard to the installer. To choose specific agents, omit `--agent '*'` and select them when prompted.
+
 For a chat-based design review, attach the [skill instructions](SKILL.md) and screenshots of successive steps. For implementation, give the agent access to the codebase and a way to run the app.
 
 ## Try it
 
-Name the user, their task, and how far you want the agent to take the work. Here are two prompts for the same journey.
+To have the agent redesign and implement an entire journey in your project, paste this prompt:
+
+> Use the product-ux-redesign skill to redesign this website. Walk through the main task a returning user comes here to complete. Sketch two ways to organize the screens and actions, explain the tradeoffs on desktop and mobile, and implement the stronger option. Preserve existing functionality, use motion to clarify state changes, and show the flow before and after.
+
+You can also split exploration and implementation into separate requests.
 
 **Explore the flow**
 
