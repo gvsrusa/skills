@@ -31,3 +31,7 @@ Mention the skill by name, describe the task, and specify the result you want. F
 > Use Product UX Redesign to walk through checkout on mobile. Sketch two ways to arrange the order summary and payment form, and explain what the shopper can see before they commit to paying.
 
 If your assistant accepts files or text instructions, you can also open the agent instructions from the catalog and attach or paste the `SKILL.md` contents. For a design review, include screenshots of the flow. For implementation, give the agent access to the project.
+
+## Add a skill
+
+Include the agent instructions, a usage guide, and a catalog entry together. Follow the [skill contribution checklist](AGENTS.md).
