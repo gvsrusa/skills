@@ -1,27 +1,33 @@
-# Skills
+# Agent Skills
 
-Reusable workflows for AI coding agents.
+A collection of reusable workflows for AI agents. Each catalog entry links to a `SKILL.md` file with instructions the agent can follow in your project.
 
-## Product UX Redesign
+## Skill catalog
 
-Use [Product UX Redesign](skills/product-ux-redesign/SKILL.md) when an existing website needs a different user journey, screen layout, or navigation structure. The skill guides an agent through mapping a real task, comparing two designs, implementing the chosen direction, and checking the result on desktop and mobile.
+| Skill | When to use it | What the agent does |
+| --- | --- | --- |
+| [Product UX Redesign](skills/product-ux-redesign/SKILL.md) | An existing website or app makes a task difficult to complete, or its screens need a different layout, navigation structure, or motion. | Maps the current journey and identifies friction, sketches two ways to reorganize it, and explains the tradeoffs on desktop and mobile. When asked to implement, the agent builds the chosen flow, checks keyboard navigation, reduced motion, direct links, and error recovery, and reports what changed. |
 
-### Install
+## Install
 
-From the project you want to work on, run the following command and select your coding agent when prompted.
+From your project directory, run the skills installer and select the skill and coding agent you want when prompted.
+
+```sh
+npx skills add gvsrusa/skills
+```
+
+To install a specific skill directly, pass its folder name with `--skill`. For example:
 
 ```sh
 npx skills add gvsrusa/skills --skill product-ux-redesign
 ```
 
-The installer supports Claude Code, Cursor, Codex, and other coding agents. See the [skills CLI documentation](https://github.com/vercel-labs/skills#install-a-skill) for requirements and supported agents.
+For requirements and supported coding agents, see the [skills CLI documentation](https://github.com/vercel-labs/skills#install-a-skill).
 
-### Try it
+## Use a skill
 
-> Use the product-ux-redesign skill to walk through the main task a returning user comes here to complete. Show two ways to reorganize the screens. For each, show where the primary action belongs and how the flow works on a phone.
+Mention the skill by name, describe the task, and specify the result you want. For example:
 
-To implement a direction after reviewing the options:
+> Use Product UX Redesign to walk through checkout on mobile. Sketch two ways to arrange the order summary and payment form, and explain what the shopper can see before they commit to paying.
 
-> Implement the second direction for that journey. Walk the task again with real data, check keyboard navigation and reduced motion, and show the before-and-after flow.
-
-For an assistant without a skill installer, attach [SKILL.md](skills/product-ux-redesign/SKILL.md) or paste its contents with your request. Include screenshots for a design review or give a coding agent access to the project for implementation.
+If your assistant accepts files or text instructions, you can also open a skill from the catalog and attach or paste its contents. For a design review, include screenshots of the flow. For implementation, give the agent access to the project.
